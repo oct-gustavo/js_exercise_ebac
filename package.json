@@ -1,0 +1,24 @@
+{
+  "name": "js_exercise_ebac",
+  "version": "1.0.0",
+  "description": "Soluções em JavaScript para três desafios. Cada arquivo é independente e pode ser executado sozinho.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oct-gustavo/js_exercise_ebac.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/oct-gustavo/js_exercise_ebac/issues"
+  },
+  "homepage": "https://github.com/oct-gustavo/js_exercise_ebac#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
