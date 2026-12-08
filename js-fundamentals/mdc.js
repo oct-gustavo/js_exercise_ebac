@@ -12,5 +12,8 @@ function mdc(a, b) {
   return a;
 }
 
-// Exemplo
-console.log(mdc(48, 18)); // 6
+if (require.main === module) {
+  console.log(mdc(48, 18)); // 6
+}
+
+module.exports = { mdc };

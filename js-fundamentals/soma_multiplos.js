@@ -12,5 +12,8 @@ function somaMultiplos(limite = 1000) {
   return soma;
 }
 
-// Exemplo
-console.log(somaMultiplos()); // 156361
+if (require.main === module) {
+  console.log(somaMultiplos()); // 156361
+}
+
+module.exports = { somaMultiplos };

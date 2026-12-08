@@ -13,5 +13,8 @@ function indicesMaiorMenor(array) {
   return { indiceMaior, indiceMenor };
 }
 
-// Exemplo
-console.log(indicesMaiorMenor([7, 2, 9, 4])); // { indiceMaior: 2, indiceMenor: 1 }
+if (require.main === module) {
+  console.log(indicesMaiorMenor([7, 2, 9, 4])); // { indiceMaior: 2, indiceMenor: 1 }
+}
+
+module.exports = { indicesMaiorMenor };
